@@ -12,7 +12,8 @@
 <meta property="og:image" content="https://pixelstar6.github.io/century-auto-spares/images/standins/counter-box.jpg">
 <meta name="theme-color" content="#0B1F3F">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<!-- canonical: switch on once the domain exists -->
+<link rel="canonical" href="https://pixelstar6.github.io/century-auto-spares/">
+<meta property="og:url" content="https://pixelstar6.github.io/century-auto-spares/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -21,6 +22,10 @@
   "@context": "https://schema.org",
   "@type": "AutoPartsStore",
   "name": "Century Auto Spares",
+  "@id": "https://pixelstar6.github.io/century-auto-spares/#store",
+  "url": "https://pixelstar6.github.io/century-auto-spares/",
+  "image": "https://pixelstar6.github.io/century-auto-spares/images/standins/counter-box.jpg",
+  "slogan": "Genuine parts only, since 1990.",
   "description": "Family-owned auto parts supplier in Harare, Zimbabwe, selling genuine engine parts only: piston rings, pistons, bearings, gaskets and liners for Toyota, Nissan and other Japanese engines. Founded in 1990.",
   "telephone": "+263779048384",
   "foundingDate": "1990",
@@ -49,21 +54,23 @@
     { "@type": "Question", "name": "How do I order a part?", "acceptedAnswer": { "@type": "Answer", "text": "Send the make, engine code and part you need on WhatsApp, or visit the store in Harare. We check stock and reply. There is no online checkout." } },
     { "@type": "Question", "name": "How long has Century Auto Spares been trading?", "acceptedAnswer": { "@type": "Answer", "text": "Century Auto Spares was founded in 1990 by Vincent Aliam and has traded in Harare for more than 35 years. It is still family-owned." } },
     { "@type": "Question", "name": "Is Century Auto Spares connected to the 'Century' parts brand?", "acceptedAnswer": { "@type": "Answer", "text": "No. Century Auto Spares is an independent, family-owned parts supplier in Harare. It is not connected to any parts manufacturer or product brand that uses the name Century." } },
-    { "@type": "Question", "name": "Do you deliver outside Harare?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Century Auto Spares delivers outside Harare. Send us the part you need and your town on WhatsApp, and we will confirm the cost and how long it will take." } }
+    { "@type": "Question", "name": "Do you deliver outside Harare?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Century Auto Spares delivers outside Harare. Send us the part you need and your town on WhatsApp, and we will confirm the cost and how long it will take." } },
+    { "@type": "Question", "name": "Where is Century Auto Spares and when is it open?", "acceptedAnswer": { "@type": "Answer", "text": "Century Auto Spares is at 18 Kaguvi Street, Harare, Zimbabwe. It is open Monday to Saturday, 8:00 to 17:00, and closed on Sunday. Call or WhatsApp +263 779 048 384." } },
+    { "@type": "Question", "name": "Do you sell parts for Honda, Mitsubishi, Mazda and Isuzu?", "acceptedAnswer": { "@type": "Answer", "text": "We focus on Toyota and Nissan, and also carry engine parts for other Japanese makes, including Honda, Mitsubishi, Mazda and Isuzu. Send the engine code on WhatsApp and we will check the shelf for you." } }
   ]
 }
 </script>
 <style>
 :root{
   --white:#FFFFFF; --mist:#F6F7F9; --pale:#EEF2F7; --rule:#DDE2EA;
-  --navy:#12305C; --deep:#0B1F3F; --ink:#16223A; --slate:#55617A; --bar-text:#C3CEDF; --footer-rule:#22365A;
+  --navy:#12305C; --deep:#0B1F3F; --ink:#16223A; --slate:#46526A; --bar-text:#C3CEDF; --footer-rule:#22365A;
   --red:#C4262E; --red-hover:#A31E25; --wa:#25D366; --wa-hover:#1EBE5A;
   --max:1160px; --gutter:32px; --section:80px; --header-h:80px; --util-h:36px;
   --ease:cubic-bezier(.2,.7,.2,1);
 }
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header-h) + 16px)}
-body{margin:0;background:var(--white);color:var(--ink);font-family:"IBM Plex Sans","Public Sans",system-ui,sans-serif;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body{margin:0;background:var(--white);color:var(--ink);font-family:"IBM Plex Sans","Public Sans",system-ui,sans-serif;font-size:18px;line-height:1.7;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 img{max-width:100%;display:block}
 a{color:var(--navy)}
 h1,h2,h3{color:var(--navy);margin:0}
@@ -73,11 +80,16 @@ h3{font-weight:600;font-size:19px;line-height:1.35}
 p{margin:0}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gutter)}
 .section{padding:var(--section) 0}
+.glance{padding:56px 0;border-bottom:1px solid var(--rule)}
+.glance h2{font-size:26px;margin-bottom:16px}
+.glance p{font-size:20px;line-height:1.6;max-width:44em}
+.glance .upd{font-size:14px;color:var(--slate);margin-top:16px}
+@media (max-width:720px){.glance p{font-size:18px}}
 .mist{background:var(--mist)}
 .lead{font-size:19px;line-height:1.6;max-width:34em}
 .body{max-width:38em}
 .slate{color:var(--slate)}
-.caption{font-size:13px;font-weight:500;color:var(--slate)}
+.caption{font-size:14px;font-weight:500;color:var(--slate)}
 .stack>*+*{margin-top:24px}
 .skip{position:absolute;left:-9999px}
 .skip:focus{left:16px;top:16px;z-index:100;background:var(--white);padding:12px 16px}
@@ -127,7 +139,7 @@ nav.main a:hover{color:var(--navy);background-size:100% 1px}
 .hero .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--gutter);align-items:center}
 .hero .copy{grid-column:1 / span 6}
 .hero .photo{grid-column:7 / span 6;height:480px}
-.hero .hint{font-size:15px;color:var(--slate);margin-top:16px}
+.hero .hint{font-size:16px;color:var(--slate);margin-top:16px}
 .eyebrow{display:flex;align-items:center;gap:12px;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--red);margin-bottom:20px}
 .eyebrow::before{content:"";width:32px;height:3px;background:var(--red);flex:none}
 .hero h1{margin-bottom:20px}
@@ -141,7 +153,7 @@ nav.main a:hover{color:var(--navy);background-size:100% 1px}
 .facts dt{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--bar-text)}
 .facts dd{margin:0}
 .facts .fig{display:block;font-size:32px;font-weight:600;color:var(--white);line-height:1.15;margin:6px 0;letter-spacing:-.01em}
-.facts .line{font-size:14px;color:var(--bar-text)}
+.facts .line{line-height:1.45;font-size:15px;color:var(--bar-text)}
 
 /* Section heading row */
 .head{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--gutter);margin-bottom:40px}
@@ -159,7 +171,7 @@ nav.main a:hover{color:var(--navy);background-size:100% 1px}
 .tile.duo{flex-direction:column;gap:6px}
 .tile.duo img{max-height:44px}
 .tile.duo span{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--slate)}
-.brands .note{margin-top:20px;font-size:14px}
+.brands .note{margin-top:20px;font-size:15px}
 
 /* Parts */
 .parts ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:var(--gutter)}
@@ -168,7 +180,7 @@ nav.main a:hover{color:var(--navy);background-size:100% 1px}
 .parts .photo img{transition:transform .3s var(--ease)}
 .parts li:hover .photo img{transform:scale(1.03)}
 .parts h3{margin-bottom:6px}
-.parts p{font-size:15px;color:var(--slate);margin-bottom:12px;line-height:1.5}
+.parts p{font-size:16px;color:var(--slate);margin-bottom:12px;line-height:1.5}
 .parts .tlink{font-size:15px}
 
 /* Promise */
@@ -433,6 +445,14 @@ footer .base{border-top:1px solid var(--footer-rule);margin-top:40px;padding-top
   </div>
 </section>
 
+<section class="glance" id="about" aria-labelledby="about-h">
+  <div class="wrap">
+    <h2 id="about-h">Century Auto Spares in short</h2>
+    <p>Century Auto Spares is a family-owned engine parts shop at 18 Kaguvi Street, Harare, Zimbabwe. Since 1990 it has sold genuine piston rings, pistons, bearings, gaskets and cylinder liners for Toyota, Nissan and other Japanese cars. It sells genuine parts only, never copies. To order, send the make, engine code and part on WhatsApp to +263 779 048 384. The shop is open Monday to Saturday, 8:00 to 17:00.</p>
+    <p class="upd">Last updated November 2026.</p>
+  </div>
+</section>
+
 <section class="section mist brands reveal" id="brands" aria-labelledby="brands-h">
   <div class="wrap">
     <div class="top">
@@ -617,6 +637,8 @@ footer .base{border-top:1px solid var(--footer-rule);margin-top:40px;padding-top
       <details><summary><h3>How long has Century Auto Spares been trading?</h3><span class="pm" aria-hidden="true"></span></summary><p>Century Auto Spares was founded in 1990 by Vincent Aliam and has traded in Harare for more than 35 years. It is still family-owned.</p></details>
       <details><summary><h3>Is Century Auto Spares connected to the 'Century' parts brand?</h3><span class="pm" aria-hidden="true"></span></summary><p>No. Century Auto Spares is an independent, family-owned parts supplier in Harare. It is not connected to any parts manufacturer or product brand that uses the name Century.</p></details>
       <details><summary><h3>Do you deliver outside Harare?</h3><span class="pm" aria-hidden="true"></span></summary><p>Yes. Century Auto Spares delivers outside Harare. Send us the part you need and your town on WhatsApp, and we will confirm the cost and how long it will take.</p></details>
+      <details><summary><h3>Where is Century Auto Spares and when is it open?</h3><span class="pm" aria-hidden="true"></span></summary><p>Century Auto Spares is at 18 Kaguvi Street, Harare, Zimbabwe. It is open Monday to Saturday, 8:00 to 17:00, and closed on Sunday. Call or WhatsApp +263 779 048 384.</p></details>
+      <details><summary><h3>Do you sell parts for Honda, Mitsubishi, Mazda and Isuzu?</h3><span class="pm" aria-hidden="true"></span></summary><p>We focus on Toyota and Nissan, and also carry engine parts for other Japanese makes, including Honda, Mitsubishi, Mazda and Isuzu. Send the engine code on WhatsApp and we will check the shelf for you.</p></details>
       </div>
       <button class="more-q" type="button" aria-expanded="false" aria-controls="faq-extra">Show 3 more questions</button>
     </div>
