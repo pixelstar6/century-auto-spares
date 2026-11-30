@@ -16,7 +16,7 @@
 <meta property="og:url" content="https://pixelstar6.github.io/century-auto-spares/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -74,8 +74,9 @@ body{margin:0;background:var(--white);color:var(--ink);font-family:"IBM Plex San
 img{max-width:100%;display:block}
 a{color:var(--navy)}
 h1,h2,h3{color:var(--navy);margin:0}
-h1{font-weight:500;font-size:52px;line-height:1.12;letter-spacing:-.015em}
-h2{font-weight:500;font-size:34px;line-height:1.2;letter-spacing:-.01em}
+h1,h2{font-family:"Barlow Semi Condensed","IBM Plex Sans",system-ui,sans-serif}
+h1{font-weight:700;font-size:60px;line-height:1.04;letter-spacing:-.01em}
+h2{font-weight:700;font-size:42px;line-height:1.08;letter-spacing:-.005em}
 h3{font-weight:600;font-size:19px;line-height:1.35}
 p{margin:0}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gutter)}
@@ -103,15 +104,18 @@ p{margin:0}
 @keyframes grow{from{background-size:0 1px}to{background-size:100% 1px}}
 
 /* Buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:2px;font:500 16px/1.2 inherit;font-family:inherit;text-decoration:none;cursor:pointer;border:1px solid transparent;transition:background-color .15s,color .15s,border-color .15s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:4px;font:600 16px/1.2 inherit;font-family:inherit;text-decoration:none;cursor:pointer;border:1px solid transparent;transition:background-color .15s,color .15s,border-color .15s}
 .btn .icon{transition:transform .15s var(--ease)}
 .btn:hover .icon{transform:translateX(2px)}
 .btn-wa{background:var(--wa);color:var(--deep)}
 .btn-wa:hover{background:var(--wa-hover)}
 .btn-red{background:var(--red);color:var(--white)}
 .btn-red:hover{background:var(--red-hover)}
-.btn-line{background:var(--white);color:var(--navy);border-color:var(--navy)}
+.btn-line{background:var(--white);color:var(--navy);border:2px solid var(--navy)}
 .btn-line:hover{background:var(--pale)}
+.btn-navy{background:var(--navy);color:var(--white)}
+.btn-navy:hover{background:var(--deep)}
+.btn:active{transform:translateY(1px)}
 .btns{display:flex;flex-wrap:wrap;gap:16px}
 
 /* Header */
@@ -122,7 +126,14 @@ p{margin:0}
 header.site{position:sticky;top:0;z-index:50;background:var(--white);border-bottom:1px solid transparent;transition:border-color .2s}
 header.site.scrolled{border-bottom-color:var(--rule)}
 .bar{display:flex;align-items:center;height:var(--header-h);gap:40px}
-.wordmark{font-weight:600;font-size:22px;color:var(--navy);text-decoration:none;letter-spacing:-.01em;white-space:nowrap;margin-right:auto}
+.wordmark{display:inline-flex;align-items:center;gap:12px;color:var(--navy);text-decoration:none;white-space:nowrap;margin-right:auto}
+.wordmark .mk{width:44px;height:44px;flex:none;display:grid;place-items:center;background:var(--navy);color:var(--white);font:700 30px/1 "Barlow Semi Condensed",sans-serif;border-radius:4px;box-shadow:inset 0 -5px 0 var(--red)}
+.wordmark .lk{display:flex;flex-direction:column;line-height:1}
+.wordmark .l1{font:700 26px/0.95 "Barlow Semi Condensed",sans-serif;text-transform:uppercase;letter-spacing:.04em}
+.wordmark .l2{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-top:5px}
+footer .wordmark{margin-bottom:20px;color:var(--white)}
+footer .wordmark .mk{background:var(--white);color:var(--navy)}
+footer .wordmark .l2{color:var(--bar-text)}
 nav.main ul{display:flex;gap:32px;list-style:none;margin:0;padding:0}
 nav.main a{color:var(--ink);text-decoration:none;font-size:15px;padding:8px 0;background:linear-gradient(var(--navy),var(--navy)) 0 100%/0 1px no-repeat;transition:background-size .2s var(--ease),color .15s}
 nav.main a:hover{color:var(--navy);background-size:100% 1px}
@@ -130,9 +141,9 @@ nav.main a:hover{color:var(--navy);background-size:100% 1px}
 .menu-btn .icon{width:24px;height:24px}
 
 /* Photo tag */
-.photo{position:relative;overflow:hidden;border-radius:2px;background:var(--pale)}
+.photo{position:relative;overflow:hidden;border-radius:4px;background:var(--pale)}
 .photo img{width:100%;height:100%;object-fit:cover}
-.tag{display:none;position:absolute;left:12px;bottom:12px;background:var(--white);color:var(--slate);font-size:12px;line-height:1.3;padding:4px 8px;border-radius:2px}
+.tag{display:none;position:absolute;left:12px;bottom:12px;background:var(--white);color:var(--slate);font-size:12px;line-height:1.3;padding:4px 8px;border-radius:4px}
 
 /* Hero */
 .hero{padding:56px 0 64px}
@@ -152,7 +163,7 @@ nav.main a:hover{color:var(--navy);background-size:100% 1px}
 .facts dl>div:first-child{border-left:0;padding-left:0}
 .facts dt{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--bar-text)}
 .facts dd{margin:0}
-.facts .fig{display:block;font-size:32px;font-weight:600;color:var(--white);line-height:1.15;margin:6px 0;letter-spacing:-.01em}
+.facts .fig{display:block;font-family:"Barlow Semi Condensed",sans-serif;font-size:36px;font-weight:700;color:var(--white);line-height:1.15;margin:6px 0;letter-spacing:-.01em}
 .facts .line{line-height:1.45;font-size:15px;color:var(--bar-text)}
 
 /* Section heading row */
@@ -164,7 +175,7 @@ nav.main a:hover{color:var(--navy);background-size:100% 1px}
 .brands .top{margin-bottom:32px}
 .brands .top h2{margin-bottom:12px}
 .brand-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;list-style:none;margin:0;padding:0}
-.tile{height:104px;background:var(--white);border:1px solid var(--rule);border-radius:2px;display:flex;align-items:center;justify-content:center;gap:10px;text-align:center;padding:18px 20px;transition:border-color .2s}
+.tile{height:104px;background:var(--white);border:1px solid var(--rule);border-radius:4px;display:flex;align-items:center;justify-content:center;gap:10px;text-align:center;padding:18px 20px;transition:border-color .2s}
 .tile:hover{border-color:var(--navy)}
 .tile img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
 .tile .word{font-weight:800;font-size:24px;letter-spacing:.06em;color:var(--ink);font-style:italic}
@@ -199,14 +210,16 @@ nav.main a:hover{color:var(--navy);background-size:100% 1px}
 .dark .photo{background:#18304F}
 
 /* Fake checks */
-.checks{list-style:none;margin:0;padding:0;max-width:880px}
-.checks li{display:grid;grid-template-columns:220px 1fr;gap:var(--gutter);border-top:1px solid var(--rule);padding:18px 0}
+.checks{list-style:none;margin:0;padding:0;max-width:960px;counter-reset:chk}
+.checks li{display:grid;grid-template-columns:64px 200px 1fr;gap:var(--gutter);align-items:baseline;border-top:1px solid var(--rule);padding:22px 0;counter-increment:chk}
+.checks li::before{content:counter(chk,decimal-leading-zero);font:700 32px/1 "Barlow Semi Condensed",sans-serif;color:var(--red)}
+@media (max-width:720px){.checks li{grid-template-columns:48px 1fr}.checks li p{grid-column:2}.checks li::before{font-size:26px;grid-row:span 2}}
 .checks li:last-child{border-bottom:1px solid var(--rule)}
 .fake .after{margin-top:28px}
-.fake .confirm{margin-top:16px;font-size:13px;color:var(--slate);border:1px dashed var(--slate);display:inline-block;padding:4px 8px;border-radius:2px}
+.fake .confirm{margin-top:16px;font-size:13px;color:var(--slate);border:1px dashed var(--slate);display:inline-block;padding:4px 8px;border-radius:4px}
 
 /* Trade */
-.panel{background:var(--pale);border-radius:2px;border-top:4px solid var(--red);padding:48px;display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.panel{background:var(--pale);border-radius:4px;border-top:4px solid var(--red);padding:48px;display:grid;grid-template-columns:1fr 1fr;gap:48px}
 .panel h2{margin-bottom:24px}
 .panel .btn{margin-top:32px}
 .panel .small{margin-top:16px;font-size:15px}
@@ -218,7 +231,7 @@ nav.main a:hover{color:var(--navy);background-size:100% 1px}
 /* Find a part */
 .find .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--gutter);align-items:start}
 .find .copy{grid-column:1 / span 5}
-.find form{grid-column:7 / span 6;background:var(--white);border:1px solid var(--rule);border-radius:2px;padding:36px}
+.find form{grid-column:7 / span 6;background:var(--white);border:1px solid var(--rule);border-radius:4px;padding:36px}
 .find h2{margin-bottom:24px}
 .steps{margin:40px 0 0;padding:0;list-style:none;counter-reset:s}
 .steps li{counter-increment:s;display:grid;grid-template-columns:40px 1fr;border-top:1px solid var(--rule);padding:16px 0}
@@ -227,7 +240,7 @@ nav.main a:hover{color:var(--navy);background-size:100% 1px}
 .find .call{margin-top:24px}
 .field{margin-bottom:24px}
 .field label,.field legend{display:block;font-size:15px;font-weight:500;color:var(--ink);margin-bottom:8px;padding:0}
-.field input,.field select{width:100%;height:52px;border:1px solid var(--slate);border-radius:2px;padding:0 14px;font:16px inherit;font-family:inherit;color:var(--ink);background:var(--white);appearance:none;-webkit-appearance:none}
+.field input,.field select{width:100%;height:52px;border:1px solid var(--slate);border-radius:4px;padding:0 14px;font:16px inherit;font-family:inherit;color:var(--ink);background:var(--white);appearance:none;-webkit-appearance:none}
 .field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%2312305C' stroke-width='1.5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center;padding-right:40px}
 .field input:focus,.field select:focus{outline:2px solid var(--navy);outline-offset:0;border-color:var(--navy)}
 .help{font-size:14px;color:var(--slate);margin-top:6px}
@@ -238,8 +251,8 @@ fieldset.field{border:0;margin:0 0 32px;padding:0}
 .choices{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .choice{position:relative}
 .choice input{position:absolute;opacity:0;width:1px;height:1px}
-.choice span{display:flex;align-items:center;gap:8px;min-height:52px;padding:0 14px;border:1px solid var(--slate);border-radius:2px;font-size:15px;cursor:pointer;transition:background-color .15s,border-color .15s}
-.choice span::before{content:"";width:16px;height:16px;flex:none;border:1px solid var(--slate);border-radius:2px;background:var(--white) no-repeat center/12px}
+.choice span{display:flex;align-items:center;gap:8px;min-height:52px;padding:0 14px;border:1px solid var(--slate);border-radius:4px;font-size:15px;cursor:pointer;transition:background-color .15s,border-color .15s}
+.choice span::before{content:"";width:16px;height:16px;flex:none;border:1px solid var(--slate);border-radius:4px;background:var(--white) no-repeat center/12px}
 .choice input:checked+span{background:var(--pale);border-color:var(--navy);color:var(--navy)}
 .choice input:checked+span::before{border-color:var(--navy);background-color:var(--navy);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12'%3E%3Cpath d='M2 6.5l2.5 2.5L10 3.5' fill='none' stroke='white' stroke-width='1.8'/%3E%3C/svg%3E")}
 .choice input:focus-visible+span{outline:2px solid var(--navy);outline-offset:2px}
@@ -252,8 +265,9 @@ fieldset.field{border:0;margin:0 0 32px;padding:0}
 .profile table{grid-column:5 / span 8;border-collapse:collapse;width:100%}
 .profile th,.profile td{text-align:left;vertical-align:top;padding:14px 0;border-top:1px solid var(--rule)}
 .profile tr:last-child th,.profile tr:last-child td{border-bottom:1px solid var(--rule)}
-.profile th{font-weight:400;font-size:15px;color:var(--slate);width:38%;padding-right:24px}
-.tbc{display:inline-block;border:1px dashed var(--slate);color:var(--slate);font-size:14px;padding:2px 8px;border-radius:2px}
+.profile th{font-weight:600;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--slate);width:34%;padding-right:24px;padding-top:17px}
+.profile td{font-weight:500}
+.tbc{display:inline-block;border:1px dashed var(--slate);color:var(--slate);font-size:14px;padding:2px 8px;border-radius:4px}
 
 /* FAQ */
 .faq .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--gutter)}
@@ -284,14 +298,14 @@ details[open] .pm::after{transform:rotate(0)}
 .visit dd{margin:4px 0 0}
 .visit dd a{color:var(--ink)}
 .visit .maplink{display:inline-block;margin-top:24px}
-.map{height:440px;border:0;width:100%;border-radius:2px;filter:grayscale(1) contrast(.95);background:var(--pale);display:block}
-.shopfront{margin-top:24px;aspect-ratio:3/2;border:1px dashed var(--slate);border-radius:2px;display:flex;align-items:center;justify-content:center;color:var(--slate);font-size:15px;padding:24px;text-align:center}
+.map{height:440px;border:0;width:100%;border-radius:4px;filter:grayscale(1) contrast(.95);background:var(--pale);display:block}
+.shopfront{margin-top:24px;aspect-ratio:3/2;border:1px dashed var(--slate);border-radius:4px;display:flex;align-items:center;justify-content:center;color:var(--slate);font-size:15px;padding:24px;text-align:center}
 
 /* Footer */
 footer.site{background:var(--deep);color:var(--bar-text);padding:64px 0 32px;font-size:15px}
 footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:var(--gutter)}
-footer .wm{color:var(--white);font-weight:600;font-size:22px;display:block;margin-bottom:16px}
-footer h2{color:var(--white);font-size:15px;font-weight:600;letter-spacing:0;margin-bottom:16px}
+footer .wm{display:inline-flex}
+footer h2{font-family:inherit;color:var(--white);font-size:15px;font-weight:600;letter-spacing:0;margin-bottom:16px}
 footer ul{list-style:none;margin:0;padding:0}
 footer li{margin-bottom:8px}
 footer a{color:var(--bar-text);text-decoration:none}
@@ -322,7 +336,8 @@ footer .base{border-top:1px solid var(--footer-rule);margin-top:40px;padding-top
   h3{font-size:18px}
   .lead{font-size:17px}
   .util{display:none}
-  .wordmark{font-size:19px}
+  .wordmark .l1{font-size:22px}
+  .wordmark .mk{width:38px;height:38px;font-size:26px}
   .bar{gap:12px}
   .bar>.btn{display:none}
   .menu-btn{display:inline-flex}
@@ -339,7 +354,7 @@ footer .base{border-top:1px solid var(--footer-rule);margin-top:40px;padding-top
   .facts dl>div{padding:18px 16px;border-left:1px solid rgba(255,255,255,.14)}
   .facts dl>div:nth-child(odd){border-left:0;padding-left:0}
   .facts dl>div:nth-child(n+3){border-top:1px solid rgba(255,255,255,.14)}
-  .facts .fig{font-size:22px}
+  .facts .fig{font-size:26px}
   .head{margin-bottom:28px}
   .brands .top{display:block}
   .parts ul{display:block}
@@ -397,7 +412,7 @@ footer .base{border-top:1px solid var(--footer-rule);margin-top:40px;padding-top
 
 <header class="site" id="top">
   <div class="wrap bar">
-    <a class="wordmark" href="#top">Century Auto Spares</a>
+    <a class="wordmark" href="#top" aria-label="Century Auto Spares, home"><!-- STAND-IN mark until the real logo exists --><span class="mk" aria-hidden="true">C</span><span class="lk"><span class="l1">Century</span><span class="l2">Auto Spares · Since 1990</span></span></a>
     <nav class="main" id="nav" aria-label="Main">
       <ul>
         <li><a href="#parts">Parts</a></li>
@@ -422,7 +437,7 @@ footer .base{border-top:1px solid var(--footer-rule);margin-top:40px;padding-top
       <p class="lead">Piston rings, pistons, bearings, gaskets and liners for the engines Zimbabwe runs. Every part on our shelves is genuine. If we cannot get the genuine one, we tell you. We do not sell a copy in its place.</p>
       <div class="btns">
         <a class="btn btn-wa" href="https://wa.me/263779048384?text=Hello%20Century%20Auto%20Spares%2C%20I%27m%20looking%20for%20a%20part." data-wa><svg class="icon"><use href="#wa"/></svg>Ask for a part on WhatsApp</a>
-        <a class="btn btn-line" href="#trade">Open a trade or fleet account</a>
+        <a class="btn btn-navy" href="#trade">Open a trade or fleet account</a>
       </div>
       <p class="hint">Send the make, engine and part. We check the shelf and reply on WhatsApp.</p>
     </div>
@@ -534,7 +549,7 @@ footer .base{border-top:1px solid var(--footer-rule);margin-top:40px;padding-top
       <div>
         <h2 id="trade-h">For workshops, fleets and parts shops</h2>
         <p class="body">If you buy engine parts every week, you need a supplier whose stock you never have to second-guess. We supply mechanics and workshops, fleet operators and other parts shops with the same genuine-only stock we sell over the counter.</p>
-        <a class="btn btn-line" href="https://wa.me/263779048384?text=Hello%20Century%20Auto%20Spares%2C%20I%27d%20like%20to%20ask%20about%20a%20trade%20or%20fleet%20account." data-wa>Enquire about a trade or fleet account</a>
+        <a class="btn btn-navy" href="https://wa.me/263779048384?text=Hello%20Century%20Auto%20Spares%2C%20I%27d%20like%20to%20ask%20about%20a%20trade%20or%20fleet%20account." data-wa>Enquire about a trade or fleet account</a>
         <p class="small slate">Tell us your business name and what you buy each month, and we will talk you through account terms.</p>
       </div>
       <ul>
@@ -674,7 +689,7 @@ footer .base{border-top:1px solid var(--footer-rule);margin-top:40px;padding-top
   <div class="wrap">
     <div class="cols">
       <div>
-        <span class="wm">Century Auto Spares</span>
+        <span class="wm wordmark on-dark-mark"><span class="mk" aria-hidden="true">C</span><span class="lk"><span class="l1">Century</span><span class="l2">Auto Spares · Since 1990</span></span></span>
         <p>Genuine engine parts for Toyota, Nissan and other Japanese makes. Family-owned in Harare since 1990.</p>
       </div>
       <div>
