@@ -139,6 +139,14 @@ ul, ol, dl, dd { margin: 0; padding: 0; list-style: none; }
 .stat .num { display: block; margin-top: 8px; font-size: 34px; font-weight: 700; color: var(--navy); line-height: 1.1; }
 .stat .note { display: block; margin-top: 4px; font-size: 14px; color: var(--muted); }
 
+/* Review */
+.review { margin: 32px 0 0; max-width: 760px; border-left: 4px solid var(--red); background: #fff; border-radius: 0 var(--radius) var(--radius) 0; padding: 24px 28px; box-shadow: 0 1px 3px rgba(15,23,42,.06); }
+.review .stars { color: #F59E0B; font-size: 18px; letter-spacing: 2px; }
+.review blockquote { margin: 8px 0 0; }
+.review blockquote p { font-size: 18px; line-height: 1.6; color: var(--ink); }
+.review figcaption { margin-top: 12px; font-size: 14px; color: var(--muted); }
+.review figcaption a { color: var(--navy); font-weight: 600; }
+
 /* Partners */
 .partners { position: relative; overflow: hidden; background: var(--navy); }
 .partners .blob { position: absolute; left: -160px; top: 80px; width: 380px; height: 380px; border-radius: 50%; background: rgba(220,38,38,.1); filter: blur(70px); pointer-events: none; }
