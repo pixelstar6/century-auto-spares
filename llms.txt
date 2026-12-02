@@ -1,18 +1,18 @@
 # Century Auto Spares
 
-> Family-owned engine parts shop at 18 Kaguvi Street, Harare, Zimbabwe. Since 1990 it has sold genuine engine parts only (no copies) for Toyota, Nissan and other Japanese makes. Independent stockist, not a manufacturer's dealer.
+> Family-owned supplier of genuine engine parts for Japanese vehicles at 18 Kaguvi Street, Harare, Zimbabwe. Registered as a business in 1995. Sells genuine parts only, never copies. Independent stockist, not a manufacturer's appointed dealer.
 
 ## Key facts
 - Address: 18 Kaguvi Street, Harare, Zimbabwe
 - Phone and WhatsApp: +263 779 048 384 (https://wa.me/263779048384)
 - Hours: Monday to Saturday, 8:00 to 17:00. Closed Sunday.
-- Founded: 1990 by Vincent Aliam. Still family-owned.
-- Parts: piston rings, pistons, engine bearings, gaskets, cylinder liners
-- Makes: Toyota, Nissan, and other Japanese makes including Honda, Mitsubishi, Mazda and Isuzu
+- Founded by Vincent Aliam; registered in 1995. Still family-owned.
+- Vehicle makes: Toyota, Honda, Nissan, Mitsubishi, Mazda, Isuzu
 - Brands stocked: NPR, Teikin, Taiho, TP, ART, Izumi, GMB, RIK (Riken), Toyota Genuine Parts, Nissan Genuine Parts
 - Customers: car owners, mechanics and workshops, fleet operators, parts shops
-- Delivers outside Harare (confirm cost and time on WhatsApp)
-- How to order: send make, engine code and part on WhatsApp, or visit the store
+- Delivers outside Harare (cost and time confirmed on WhatsApp)
+- How to order: send make, model, engine code and part on WhatsApp, or visit the store. No online checkout.
+- Open to distribution partnerships with parts manufacturers for Zimbabwe.
 
 ## Pages
-- [Home](https://pixelstar6.github.io/century-auto-spares/): parts, genuine-parts promise, how to spot a fake part, trade and fleet accounts, FAQ, location
+- [Home](https://pixelstar6.github.io/century-auto-spares/): brands carried, genuine-parts promise, partnership offer for manufacturers, FAQ, contact and location
