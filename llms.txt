@@ -19,5 +19,13 @@
 ## Pages
 - [Home](https://centuryautospares.com/): brands carried, genuine-parts promise, partnership offer for manufacturers, FAQ, contact and location
 
+## Parts by make
+- [Toyota engine parts in Harare](https://centuryautospares.com/parts/toyota/): brands carried for Toyota engines, how to order by engine code, delivery outside Harare
+- [Honda engine parts in Harare](https://centuryautospares.com/parts/honda/): brands carried for Honda engines, how to order by engine code, delivery outside Harare
+- [Nissan engine parts in Harare](https://centuryautospares.com/parts/nissan/): brands carried for Nissan engines, how to order by engine code, delivery outside Harare
+- [Mitsubishi engine parts in Harare](https://centuryautospares.com/parts/mitsubishi/): brands carried for Mitsubishi engines, how to order by engine code, delivery outside Harare
+- [Mazda engine parts in Harare](https://centuryautospares.com/parts/mazda/): brands carried for Mazda engines, how to order by engine code, delivery outside Harare
+- [Isuzu engine parts in Harare](https://centuryautospares.com/parts/isuzu/): brands carried for Isuzu engines, how to order by engine code, delivery outside Harare
+
 ## Articles
 - [How to spot fake piston rings in Zimbabwe](https://centuryautospares.com/articles/spot-fake-piston-rings/): seven checks before you pay (box, label, part number, size, ring markings, price, shop), what to do if you already bought rings, and why CMED advises buying from MIAZ-registered suppliers
